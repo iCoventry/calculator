@@ -1,0 +1,4 @@
+.env
+*.log
+.claude-progress/
+ss-path.txt
